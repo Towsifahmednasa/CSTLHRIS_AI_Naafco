@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Microsoft.NET.Test.Sdk" />
+    <PackageReference Include="xunit" />
+    <PackageReference Include="xunit.runner.visualstudio" />
+    <Using Include="Xunit" />
+    <ProjectReference Include="../../src/Modules/Hrms.Administration/Hrms.Administration.csproj" />
+    <ProjectReference Include="../../src/Modules/Hrms.Assistant/Hrms.Assistant.csproj" />
+    <ProjectReference Include="../../src/Modules/Hrms.Accounts/Hrms.Accounts.csproj" />
+    <ProjectReference Include="../../src/Modules/Hrms.Employees/Hrms.Employees.csproj" />
+    <ProjectReference Include="../../src/Modules/Hrms.Knowledge/Hrms.Knowledge.csproj" />
+    <ProjectReference Include="../../src/Modules/Hrms.Recruitment/Hrms.Recruitment.csproj" />
+    <ProjectReference Include="../../src/Modules/Hrms.Payroll/Hrms.Payroll.csproj" />
+    <ProjectReference Include="../../src/Modules/Hrms.Performance/Hrms.Performance.csproj" />
+    <ProjectReference Include="../../src/Modules/Hrms.Learning/Hrms.Learning.csproj" />
+    <ProjectReference Include="../../src/Modules/Hrms.Engagement/Hrms.Engagement.csproj" />
+    <ProjectReference Include="../../src/Modules/Hrms.Helpdesk/Hrms.Helpdesk.csproj" />
+    <ProjectReference Include="../../src/Modules/Hrms.Assets/Hrms.Assets.csproj" />
+    <ProjectReference Include="../../src/Modules/Hrms.Analytics/Hrms.Analytics.csproj" />
+    <ProjectReference Include="../../src/Modules/Hrms.Records/Hrms.Records.csproj" />
+    <ProjectReference Include="../../src/Modules/Hrms.Compliance/Hrms.Compliance.csproj" />
+    <ProjectReference Include="../../src/Modules/Hrms.Time/Hrms.Time.csproj" />
+    <ProjectReference Include="../../src/Modules/Hrms.Workflow/Hrms.Workflow.csproj" />
+  </ItemGroup>
+</Project>

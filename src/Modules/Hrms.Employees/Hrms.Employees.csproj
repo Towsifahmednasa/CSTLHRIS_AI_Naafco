@@ -1,0 +1,7 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="ClosedXML" />
+    <ProjectReference Include="../../BuildingBlocks/Hrms.Platform/Hrms.Platform.csproj" />
+    <ProjectReference Include="../../BuildingBlocks/Hrms.Contracts/Hrms.Contracts.csproj" />
+  </ItemGroup>
+</Project>

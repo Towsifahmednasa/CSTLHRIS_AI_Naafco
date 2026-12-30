@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Agents.AI" />
+    <PackageReference Include="Microsoft.Extensions.AI" />
+    <PackageReference Include="Microsoft.Extensions.AI.OpenAI" />
+    <ProjectReference Include="../../BuildingBlocks/Hrms.Platform/Hrms.Platform.csproj" />
+    <ProjectReference Include="../../BuildingBlocks/Hrms.Contracts/Hrms.Contracts.csproj" />
+  </ItemGroup>
+</Project>

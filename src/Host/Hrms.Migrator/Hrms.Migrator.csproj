@@ -1,0 +1,27 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup><OutputType>Exe</OutputType><UserSecretsId>hrms-dev</UserSecretsId></PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Design" PrivateAssets="all" />
+    <ProjectReference Include="../../Modules/Hrms.Accounts/Hrms.Accounts.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Assistant/Hrms.Assistant.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Organization/Hrms.Organization.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Employees/Hrms.Employees.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Recruitment/Hrms.Recruitment.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Knowledge/Hrms.Knowledge.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Expenses/Hrms.Expenses.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Performance/Hrms.Performance.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Learning/Hrms.Learning.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Engagement/Hrms.Engagement.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Helpdesk/Hrms.Helpdesk.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Assets/Hrms.Assets.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Records/Hrms.Records.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Analytics/Hrms.Analytics.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Administration/Hrms.Administration.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Compliance/Hrms.Compliance.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Payroll/Hrms.Payroll.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Time/Hrms.Time.csproj" />
+    <ProjectReference Include="../../Modules/Hrms.Workflow/Hrms.Workflow.csproj" />
+    <Content Include="../Hrms.WebApi/appsettings.json" Link="appsettings.json" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../Hrms.WebApi/appsettings.Local.json" Link="appsettings.Local.json" CopyToOutputDirectory="PreserveNewest" Condition="Exists('../Hrms.WebApi/appsettings.Local.json')" />
+  </ItemGroup>
+</Project>

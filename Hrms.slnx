@@ -1,0 +1,36 @@
+<Solution>
+  <Folder Name="/src/" />
+  <Folder Name="/src/BuildingBlocks/">
+    <Project Path="src/BuildingBlocks/Hrms.Contracts/Hrms.Contracts.csproj" />
+    <Project Path="src/BuildingBlocks/Hrms.Platform/Hrms.Platform.csproj" />
+  </Folder>
+  <Folder Name="/src/Host/">
+    <Project Path="src/Host/Hrms.Migrator/Hrms.Migrator.csproj" />
+    <Project Path="src/Host/Hrms.WebApi/Hrms.WebApi.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/">
+    <Project Path="src/Modules/Hrms.Accounts/Hrms.Accounts.csproj" />
+    <Project Path="src/Modules/Hrms.Administration/Hrms.Administration.csproj" />
+    <Project Path="src/Modules/Hrms.Assistant/Hrms.Assistant.csproj" />
+    <Project Path="src/Modules/Hrms.Engagement/Hrms.Engagement.csproj" />
+    <Project Path="src/Modules/Hrms.Helpdesk/Hrms.Helpdesk.csproj" />
+    <Project Path="src/Modules/Hrms.Analytics/Hrms.Analytics.csproj" />
+    <Project Path="src/Modules/Hrms.Assets/Hrms.Assets.csproj" />
+    <Project Path="src/Modules/Hrms.Records/Hrms.Records.csproj" />
+    <Project Path="src/Modules/Hrms.Compliance/Hrms.Compliance.csproj" />
+    <Project Path="src/Modules/Hrms.Employees/Hrms.Employees.csproj" />
+    <Project Path="src/Modules/Hrms.Knowledge/Hrms.Knowledge.csproj" />
+    <Project Path="src/Modules/Hrms.Learning/Hrms.Learning.csproj" />
+    <Project Path="src/Modules/Hrms.Organization/Hrms.Organization.csproj" />
+    <Project Path="src/Modules/Hrms.Recruitment/Hrms.Recruitment.csproj" />
+    <Project Path="src/Modules/Hrms.Expenses/Hrms.Expenses.csproj" />
+    <Project Path="src/Modules/Hrms.Performance/Hrms.Performance.csproj" />
+    <Project Path="src/Modules/Hrms.Payroll/Hrms.Payroll.csproj" />
+    <Project Path="src/Modules/Hrms.Time/Hrms.Time.csproj" />
+    <Project Path="src/Modules/Hrms.Workflow/Hrms.Workflow.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Hrms.IntegrationTests/Hrms.IntegrationTests.csproj" />
+    <Project Path="tests/Hrms.UnitTests/Hrms.UnitTests.csproj" />
+  </Folder>
+</Solution>

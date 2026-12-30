@@ -1,0 +1,38 @@
+bin/
+obj/
+.vs/
+.idea/
+*.user
+TestResults/
+appsettings.Local.json
+node_modules/
+src/Host/Hrms.WebApi/wwwroot/
+*.local.txt
+
+# Never in the repository: secrets of this computer
+*.local.*
+*.Local.*
+.env*
+*.pfx
+*.pem
+*.key
+
+# Employee data, database backups and office files
+*.xlsx
+*.xls
+*.csv
+*.bak
+*.mdf
+*.ldf
+*.docx
+*.pdf
+
+# Old copies, archives and build leftovers
+_before_*/
+*.zip
+*.tsbuildinfo
+*.log
+.claude/
+
+# Design notes and pictures: kept on the PC only
+docs/design/

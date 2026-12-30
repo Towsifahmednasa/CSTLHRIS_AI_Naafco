@@ -1,0 +1,67 @@
+/** Drawn here, so that nothing is loaded from outside. Each is made for a square of 24. */
+const shapes = {
+  home: 'M4 11l8-7 8 7M6 9.5V20h12V9.5M10 20v-6h4v6',
+  approvals: 'M4 5h16v14H4zM8 12l3 3 5-6',
+  leave: 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M9 15h6',
+  attendance: 'M12 21a9 9 0 100-18 9 9 0 000 18zM12 7v5l3.5 2',
+  change: 'M4 8h13M13 4l4 4-4 4M20 16H7M11 12l-4 4 4 4',
+  tasks: 'M9 6h11M9 12h11M9 18h11M4 6l1 1 2-2M4 12l1 1 2-2M4 18l1 1 2-2',
+  performance: 'M12 21a9 9 0 100-18 9 9 0 000 18zM12 16a4 4 0 100-8 4 4 0 000 8zM12 12h.01',
+  training: 'M2 9l10-5 10 5-10 5zM6 11.5V17c3 2.6 9 2.6 12 0v-5.5M22 9v6',
+  engagement: 'M12 20S4 15 4 9.2A4.2 4.2 0 0112 7a4.2 4.2 0 018 2.2C20 15 12 20 12 20z',
+  helpdesk: 'M12 21a9 9 0 100-18 9 9 0 000 18zM9.5 9.5a2.5 2.5 0 114 2c-1 .8-1.5 1.2-1.5 2.5M12 17h.01',
+  documents: 'M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6',
+  assets: 'M4 5h16v11H4zM2 20h20',
+  compliance: 'M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4',
+  policies: 'M5 4h11a3 3 0 013 3v13H8a3 3 0 01-3-3zM5 17a3 3 0 013-3h11M9 8h6',
+  interviews: 'M4 5h16v11H9l-5 4zM8 9h8M8 12h5',
+  analytics: 'M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-6',
+  surveys: 'M5 4h14v16H5zM9 9h6M9 13h6M9 17h3M9 4V2h6v2',
+  letters: 'M3 6h18v12H3zM3 7l9 7 9-7',
+  register: 'M3 8l9-5 9 5v8l-9 5-9-5zM3 8l9 5 9-5M12 13v8',
+  school: 'M4 4h7a1 1 0 011 1v15a2 2 0 00-2-2H4zM20 4h-7a1 1 0 00-1 1v15a2 2 0 012-2h6z',
+  exams: 'M5 3h14v18H5zM8 8l1 1 2-2M13 8h3M8 14l1 1 2-2M13 14h3',
+  skills: 'M12 3l2.6 5.6 6 .7-4.5 4.1 1.2 6-5.3-3-5.3 3 1.2-6L3.4 9.300l6-.7z',
+  people: 'M9 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM2.5 20c0-3.6 2.9-6 6.5-6s6.5 2.4 6.5 6M16 4.500a3.5 3.5 0 010 6.200M18 14.500c2.2.8 3.5 2.7 3.5 5.5',
+  recruitment: 'M10 11a3.5 3.5 0 100-7 3.5 3.5 0 000 7zM3.5 20c0-3.6 2.9-6 6.5-6 1.5 0 2.9.4 4 1.200M18 14v6M15 17h6',
+  jobs: 'M3 8h18v12H3zM9 8V5h6v3M3 13h18',
+  organisation: 'M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4',
+  pay: 'M3 6h18v12H3zM12 15a3 3 0 100-6 3 3 0 000 6zM6 9h.01M18 15h.01',
+  loans: 'M12 21a9 9 0 100-18 9 9 0 000 18zM8 15l7-7M9 9h.01M15 15h.01',
+  raise: 'M4 19h16M6 15l4-4 3 3 6-7M15 7h4v4',
+  gift: 'M4 11h16v9H4zM3 7h18v4H3zM12 7v13M12 7C10 3 6 3.500 7 6c.4.8 2 1 5 1zM12 7c2-4 6-3.500 5-1-.4.8-2 1-5 1z',
+  expenses: 'M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2zM9 8h6M9 12h6',
+  payroll: 'M4 4h16v16H4zM4 9h16M9 9v11M13 14h4',
+  workflow: 'M5 4h5v5H5zM14 15h5v5h-5zM7.5 9v8.500H14M19 6.500h-6M16 3.500l3 3-3 3',
+  settings: 'M4 7h9M17 7h3M15 9.500a2.5 2.5 0 100-5 2.5 2.5 0 000 5zM4 17h3M11 17h9M9 19.500a2.5 2.5 0 100-5 2.5 2.5 0 000 5z',
+  spark: 'M12 3l2 6.5 6.5 2.5-6.5 2.500L12 21l-2-6.500L3.5 12 10 9.500z',
+  form: 'M4 4h16v16H4zM8 9h8M8 13h8M8 17h4',
+  company: 'M5 21V4h9v17M14 9h5v12M3 21h18M8 8h3M8 12h3M8 16h3',
+  key: 'M8 15a4 4 0 100-8 4 4 0 000 8zM12 11h9M18 11v4M15 11v3',
+  plug: 'M9 3v5M15 3v5M6 8h12v3a6 6 0 01-12 0zM12 17v4',
+  history: 'M4 12a8 8 0 108-8c-3 0-5.3 1.5-6.7 3.500M4 4v4h4M12 8v4l3 2',
+  pulse: 'M3 12h4l3-7 4 14 3-7h4',
+  bell: 'M6 16V11a6 6 0 0112 0v5l2 2H4zM10 21h4',
+  flag: 'M5 21V4h11l-2 4 2 4H5',
+  check: 'M4 4h16v16H4zM8 12l3 3 5-6',
+  menu: 'M4 6h16M4 12h16M4 18h16',
+  star: 'M12 4l2.4 5 5.6.7-4.1 3.8 1.1 5.5-5-2.8-5 2.8 1.1-5.500L4 9.7 9.6 9z',
+  down: 'M7 10l5 5 5-5',
+  eye: 'M2 12s3.5-6 10-6 10 6 10 6-3.5 6-10 6-10-6-10-6zM12 15a3 3 0 100-6 3 3 0 000 6z',
+  search: 'M11 18a7 7 0 100-14 7 7 0 000 14zM16 16l5 5',
+  warning: 'M12 4l9 16H3zM12 10v4M12 17h.01',
+} as const;
+export type IconName = keyof typeof shapes;
+
+export function Icon({ name, size = 20 }: { name: IconName; size?: number }) {
+  return <svg className="icon" width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={1.7} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true"><path d={shapes[name]} /></svg>;
+}
+
+const byPath: Record<string, IconName> = {
+  '/': 'home', '/approvals': 'approvals', '/matters': 'warning', '/leave': 'leave', '/attendance': 'attendance', '/change': 'change', '/tasks': 'tasks', '/performance': 'performance', '/training': 'training', '/engagement': 'engagement',
+  '/helpdesk': 'helpdesk', '/documents': 'documents', '/assets': 'assets', '/compliance': 'compliance', '/analytics': 'analytics', '/engagement-admin': 'surveys', '/documents-admin': 'letters', '/assets-admin': 'register',
+  '/training-admin': 'school', '/exams': 'exams', '/skills': 'skills', '/interviews': 'interviews', '/employees': 'people', '/recruitment': 'recruitment', '/jobs': 'jobs', '/organisation': 'organisation', '/policies': 'policies',
+  '/pay': 'pay', '/loans': 'loans', '/benefits': 'gift', '/raises': 'raise', '/expenses': 'expenses', '/payroll': 'payroll', '/workflow': 'workflow', '/time-setup': 'settings', '/performance-setup': 'settings', '/pay-setup': 'settings', '/ai': 'spark',
+  '/setup': 'flag', '/data-check': 'check', '/person-form': 'form', '/custom-fields': 'form', '/company': 'company', '/accounts': 'key', '/integration': 'plug', '/audit': 'history', '/system': 'pulse',
+};
+export const iconOf = (path: string): IconName => byPath[path] ?? 'form';
